@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi all, I'm McintyreRebecca744 🔥
 
-<!--
-**McintyreRebecca744/McintyreRebecca744** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer who is never far from woodworking
 
-Here are some ideas to get you started:
+Software developer | JavaScript. Automating my home lab. Learning Ukrainian. 🏔️ ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Random fact:** I own more keyboards than desks.
+
+**Quick intro:** Full-stack developer · SQL & PostgreSQL.
+
+**Currently:** Building a tool that scratches my own itch; Learning Elixir and Swift.
+
+**Tech I use:** C++ & Python, Kotlin & Android, Python & pandas, Haskell, TypeScript & Next.js, SQL & PostgreSQL, Dart
+
+Happy coding!
